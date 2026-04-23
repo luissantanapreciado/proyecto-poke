@@ -1,0 +1,347 @@
+body
+* {
+    box-sizing: border-box; /* el borde y padding se cuentan dentro del ancho */
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+    font-family: Arial, sans-serif;
+    background: url("data:image/jpeg;base64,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QEBAQEBAQEBAQEBAQEBAQEBAQEBBQtpOjZk8kk0c743vcXEPAe255WsWj4qu2PfLbi6yaRFZjhzLbDZiehBEwjPWNflcw3Dslr3uARbMN44qm1Zr5ehgy1yz8Lm9S7hvXaQr6q/ovmz9JkaB9UW/Ed/6/FU5bPQ6HFrn5fumFS9FaejrD+squsI7MTc34nXaz/6P4Vf09d338nme1c3Zg7Y824/l6/0dVW58wICAgICAgICAgICAgICAgICAgICAgICAgICAgICDnfS5gM9Q2KSKMyMjbIHtbq8B+TUN3uHZ4a9yqy1mW7ostaTMTOpnTiDMFAka8Ou0G9jv03eOqqidQ33pFrbW6jjswd+vxWa87l6+CnbSG9R0ckpyxRvkPJoLreNt3muVrM+E8mSmON3mI+7qmw2Cupqc9Y3LI9xc4XBsBo0XGm7X8RW7DSa158vmPaXU1z5fgniI/wC1jVzzxAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEFS2p2Cp6s9Y3/l5Sbue0XD+edlxc/aBB53VdscS1YOqtj4nmPkyYZsJSR2Lw6d32zZvkxulvG6hXp6R55ac3tXPfivwx9P7/ANtLLBC1gDWNaxo3BoDQPABXRER4eda02ndp3LIuoiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg/9k=");
+    background-size: cover;           /* la imagen cubre toda la pantalla */
+    background-repeat: no-repeat;
+     padding-top: 55px;       /* espacio para que la topbar no tape el contenido */
+    
+}
+
+h1 {
+    text-align: center;
+    color: yellowgreen;
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+/*  toda la barra de arriba*/
+#topbar {
+    position: fixed;    /* se queda hacia arriba aunque cambies */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 55px;
+
+    display: flex;                   /* pone logo y botones en fila */
+    align-items: center;             /* centra verticalmente */
+    justify-content: space-between;  /* logo de un lado botones pa el otro lado */
+
+    padding: 0 20px;   /* espacio lateral adentro */
+    background: red;
+    color: black;
+    z-index: 999;      /* se pone encima de todo lo demas */
+}
+
+/* logo pokedex */
+#topbar .logo {
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer; /* muestra la manita al pasar el mouse */
+}
+
+/* botones de arriba */
+#topbar nav {
+    display: flex;
+    gap: 8px; /* espacio entre botones */
+}
+
+/* botones de arriba  */
+#topbar nav button {
+    background: rgba(255, 255, 255, 0.15); 
+    border: none;
+    color: black;
+    padding: 7px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* botones de arriba tocar*/
+#topbar nav button:hover {
+    background: black;
+    color: crimson;
+}
+
+/* El botón de arriba color*/
+#topbar nav button.activo {
+    background: black;
+    color: crimson;
+    font-weight: bold;
+}
+
+/* sesiones */
+.pagina {
+    display: none;         /* oculto por defecto */
+    max-width: 950px;      /* ancho máximo centrado */
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+/* Cuando el JS agrega la clase "visible", la sección aparece */
+.pagina.visible {
+    display: block;
+}
+
+/* boton buscar pokemon*/
+.btn {
+    padding: 10px 20px;
+    background: crimson;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+/* color por el boton */
+.btn:hover {
+    background: black;
+}
+
+/* boton volver */
+.btn-gris {
+    background: crimson;
+}
+/* color por el boton en equipo*/
+.btn-gris:hover {
+    background: black;
+}
+
+/* boton de buscar */
+.busqueda-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* barra de busqueda */
+.busqueda-box input {
+    width: 300px;
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 2px solid black;
+    border-radius: 8px;
+}
+.busqueda-box input:focus {
+    outline: none;
+    border-color: white;
+}
+
+/* botones categoria*/
+.tipos-fila {
+    display: flex;
+    flex-wrap: wrap;     /* si no caben en una linea bajan a la siguiente */
+    justify-content: center;
+    gap: 7px;
+    margin-bottom: 15px;
+}
+
+/* Cada boton de tipo */
+.btn-tipo {
+    padding: 5px 12px;
+    border: none;
+    border-radius: 20px;  
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: capitalize; /* primera letra en mayúscula */
+    color: white;
+    cursor: pointer;
+    
+}
+
+
+
+/* El boton todos */
+.btn-tipo.todos {
+    background: #555;
+}
+
+/* el color de su categoria   */
+.fire      { background: #f08030; }
+.water     { background: #6890f0; }
+.grass     { background: #78c850; }
+.electric  { background: #f8d030; color: #333; } /* texto oscuro en fondo amarillo */
+.psychic   { background: #f85888; }
+.ice       { background: #98d8d8; color: #333; }
+.dragon    { background: #7038f8; }
+.dark      { background: #705848; }
+.fairy     { background: #ee99ac; color: #333; }
+.normal    { background: #a8a878; }
+.fighting  { background: #c03028; }
+.flying    { background: #a890f0; }
+.poison    { background: #a040a0; }
+.ground    { background: #e0c068; color: #333; }
+.rock      { background: #b8a038; }
+.bug       { background: #a8b820; }
+.ghost     { background: #705898; }
+.steel     { background: #b8b8d0; color: #333; }
+
+/* fila generaciones */
+.gen-fila {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    margin-bottom: 18px;
+}
+
+/*  botones gen*/
+.btn-gen {
+    padding: 5px 12px;
+    border: 2px solid green;
+    background: white;
+    color: green;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+/* fondo con el maus en gen */
+.btn-gen:hover,
+.btn-gen.seleccionado {
+    background: green;
+    color: white;
+}
+
+/*tamaño de las cartas y eso*/
+.grid {
+    display: grid;
+    /* auto-fill: crea las columnas que quepan */
+    /* minmax(130px, 1fr): cada columna mide mínimo 130px */
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 12px;
+}
+
+/* tarjeta individual*/
+.tarjeta {
+    background: white;
+    border-radius: 12px;
+    padding: 12px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: 0.15s; /* animación suave al hacer hover */
+}
+
+/* sube la imagen  */
+.tarjeta:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.18);
+}
+
+/* tamaño de la tarjeta */
+.tarjeta img {
+    width: 75px;
+    height: 75px;
+}
+
+/* nombre del pokemon*/
+.tarjeta .nom {
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 4px;
+    text-transform: capitalize;
+}
+
+/* numero de pokemon(#001, #025, etc.) */
+.tarjeta .num {
+    font-size: 11px;
+    color: #aaa;
+}
+
+/* botones para cambiar de pagina */
+.paginacion {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+/* color botones de pagina */
+.paginacion button {
+    padding: 7px 13px;
+    border: 2px solid crimson;
+    background: crimson;
+    color: black;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* Al pasar el mouse */
+.paginacion button:hover {
+    background: black;
+    color: crimson;
+    border-color: crimson;
+}
+
+/* boton de parate  */
+.paginacion button:disabled {
+    border-color: crimson;
+    color: black;
+    background-color: crimson;
+    cursor: default; /* quita la manita, no es clickeable */
+}
+
+/* color de la tarjeta de info*/
+.detalle {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* nombre del pokemon tarjeta*/
+.det-header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+/*carga de la app */
+
+.loading {
+    text-align: center;
+    padding: 40px;
+    color: #aaa;
+    font-size: 17px;
+}
+
+/* error por internet o por otra  cosa*/
+.error {
+    background: black;
+    border-radius: 10px;
+    padding: 14px;
+    color: #cc0000;
+    text-align: center;
+    margin: 15px 0;
+}
+.badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* cuadrado habilidades poder */
+.badge {
+    background: #f0f0f0;      
+    border: 1px solid #ddd;    
+    border-radius: 8px;        /* esquinas redondeadas */
+    padding: 5px 12px;         /* espacio adentro */
+    font-size: 13px;
+    text-transform: capitalize; /* primera letra mayúscula */
+    color: #333;
+}
+.snom {
+    color: chartreuse; 
+}

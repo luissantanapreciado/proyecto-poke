@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex</title>
+    <link rel="stylesheet" href="poke.css">
+</head>
+<body>
+<!-- Ira funcion oculta todo y muestra lo unico que quieras -->
+    <!-- barra de arriba e luis -->
+    <div id="topbar">
+        <!-- del logo al inicio -->
+        <div class="logo" onclick="irA('buscar')">Pokédex</div>
+
+        <nav><!-- login y mas login  -->
+            <button id="tab-buscar"  onclick="irA('buscar')">Buscar</button>
+            <button id="tab-catalogo" onclick="irA('catalogo')">Catálogo</button>
+            <button id="tab-login" onclick="irA('login')">Entrar</button>
+        </nav>
+    </div>
+
+
+    <!-- busqueda de numero o nombre-->
+    <div id="pag-buscar" class="pagina">
+        <h1>Buscar Pokémon</h1>
+
+        <div class="busqueda-box">
+            <!-- campo de texto donde se escribe el Pokémon -->
+            <input id="inputBuscar" type="text" placeholder="nombre y numero">
+            <!-- Botón que llama a la función buscarPokemon() en el JS -->
+            <button class="btn" onclick="buscarPokemon()">Buscar</button>
+        </div>
+
+        <!-- busqueda error -->
+        <div id="resultadoBuscar"></div>
+    </div>
+
+
+    <!-- catalogo-->
+    <div id="pag-catalogo" class="pagina">
+        <h1>Catálogo</h1>
+        <div class="tipos-fila" id="botonestipos"></div>
+        <!-- llena de botones gen -->
+        <div class="gen-fila" id="botonesgeneraciones"></div>
+        <!-- Aqui aparecen las tarjetas  -->
+        <div class="grid" id="gridCatalogo"></div>
+        <!-- botones de saltar paginas -->
+        <div class="paginacion" id="paginacion"></div>
+    </div>
+
+
+    <!-- detalle de la tarjeta-->
+    <div id="pag-pokemon" class="pagina">
+        <!-- regresar a donde tu estabas -->
+        <button class="btn btn-gris" onclick="historialAtras()" style="margin-bottom:15px">← Volver</button>
+
+        <!-- datos de los pokemones -->
+        <div id="contenidoPokemon"></div>
+    </div>
+
+
+    <!-- =seccion login-->
+    <div id="pag-login" class="pagina">
+        <div class="login-caja">
+            <h1>Iniciar Sesión</h1>
+            <p>escribe cualquier nombre para entrar como entrenador</p>
+            <input class="campo" id="inputUsuario" type="text" placeholder="Tu nombre">
+            <input class="campo" id="inputPass" type="password" placeholder="Contraseña (cualquiera)">
+            <div id="errorLogin" style="color:#cc0000;font-size:13px;margin-bottom:10px;display:none">
+              <!-- Error a no colocar mensaje -->
+            </div>
+
+          
+            <button class="btn" onclick="iniciarSesion()" style="width:100%">Entrar</button>
+        </div>
+    </div>
+
+
+    
+  
+    <div id="pag-equipo" class="pagina">
+        <h1>Mi Equipo</h1>
+
+        <!-- guardado de pokemons-->
+        <div id="contenidoEquipo"></div>
+    </div>
+
+
+   
+    <script src="poke.js"></script>
+
+</body>
+</html>
